@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Editar pessoas</h1>
+
+    <form action="/pessoas/{{pessoa.id}}" method="post">
+    <label for="nome">Nome</label>
+
+    <input type="text" name="nome" value="{{pessoa.nome}}" required>
+
+    <button type="submit">Salvar</button>
+    </form>
+
+    <a href="/pessoas">Voltar</a>
+</body>
+</html>
